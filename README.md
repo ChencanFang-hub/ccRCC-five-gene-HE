@@ -89,6 +89,6 @@ bash reproduce/run.sh
 
 The script draws every panel as a separate PDF in `results/`, recomputes the statistics and compares them with the expected values. It needs no slides, features or downloads. See the [guide](reproduce/README.md) for the content of each figure and source table.
 
-## License and citation
+## License
 
-Code, model weights and source data in this repository are released under the [MIT license](LICENSE). Encoders, features, slides and cohort data remain under the terms of their providers. The manuscript is in preparation. Until it is published, please cite this repository.
+Code, model weights and source data in this repository are released under the [MIT license](LICENSE). Encoders, features, slides and cohort data remain under the terms of their providers.
