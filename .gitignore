@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.h5
+*.hdf5
+*.svs
+*.tiff
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.env
+.env.*
+results/
+results-example.tsv
+results-tiles/

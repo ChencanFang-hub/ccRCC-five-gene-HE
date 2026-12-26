@@ -1,0 +1,304 @@
+figure	item	statistic	value
+01	TCGA	n	495.0
+01	TCGA	rho	0.3429063720659646
+01	TCGA	P	4.189482860635065e-15
+01	CPTAC	n	189.0
+01	CPTAC	rho	0.4348850850530583
+01	CPTAC	P	4.0262450371290925e-10
+02	TCGA INTS3	n	495.0
+02	TCGA INTS3	rho	0.271950205990953
+02	TCGA INTS3	P	7.674122228287664e-10
+02	TCGA PPP2R5C	n	495.0
+02	TCGA PPP2R5C	rho	0.489471234949959
+02	TCGA PPP2R5C	P	3.485208243898135e-31
+02	TCGA RCAN1	n	495.0
+02	TCGA RCAN1	rho	0.4488417213799217
+02	TCGA RCAN1	P	6.547437710856782e-26
+02	TCGA SQSTM1	n	495.0
+02	TCGA SQSTM1	rho	0.3166660730327963
+02	TCGA SQSTM1	P	5.431588094007149e-13
+02	TCGA WDR26	n	495.0
+02	TCGA WDR26	rho	0.2737331853206217
+02	TCGA WDR26	P	5.885643070674716e-10
+02	CPTAC INTS3	n	189.0
+02	CPTAC INTS3	rho	-0.0511864768303738
+02	CPTAC INTS3	P	0.4842470339845324
+02	CPTAC PPP2R5C	n	189.0
+02	CPTAC PPP2R5C	rho	0.4783270232318385
+02	CPTAC PPP2R5C	P	3.3773124188016078e-12
+02	CPTAC RCAN1	n	189.0
+02	CPTAC RCAN1	rho	0.3293002008567518
+02	CPTAC RCAN1	P	3.713581542863153e-06
+02	CPTAC SQSTM1	n	189.0
+02	CPTAC SQSTM1	rho	0.2061838994649744
+02	CPTAC SQSTM1	P	0.0044215984779702
+02	CPTAC WDR26	n	189.0
+02	CPTAC WDR26	rho	-0.1136742565633943
+02	CPTAC WDR26	P	0.1193641744237179
+03	TCGA overall survival, Low	n	165.0
+03	TCGA overall survival, Low	events	44.0
+03	TCGA overall survival, Middle	n	165.0
+03	TCGA overall survival, Middle	events	49.0
+03	TCGA overall survival, High	n	165.0
+03	TCGA overall survival, High	events	70.0
+03	TCGA overall survival	n	495.0
+03	TCGA overall survival	events	163.0
+03	TCGA overall survival	HR_per_SD	1.3901911290700557
+03	TCGA overall survival	CI_low	1.1933177253370442
+03	TCGA overall survival	CI_high	1.6195446814461911
+03	TCGA overall survival	P	2.35357824029473e-05
+03	TCGA overall survival	logrank_P	0.0003668722801419
+03	CPTAC overall survival, Low	n	63.0
+03	CPTAC overall survival, Low	events	9.0
+03	CPTAC overall survival, Middle	n	63.0
+03	CPTAC overall survival, Middle	events	7.0
+03	CPTAC overall survival, High	n	63.0
+03	CPTAC overall survival, High	events	15.0
+03	CPTAC overall survival	n	189.0
+03	CPTAC overall survival	events	31.0
+03	CPTAC overall survival	HR_per_SD	1.4259800763851485
+03	CPTAC overall survival	CI_low	1.0310011928649383
+03	CPTAC overall survival	CI_high	1.972276261482243
+03	CPTAC overall survival	P	0.0319957993265067
+03	CPTAC overall survival	logrank_P	0.1481799314449479
+04	TCGA M0 progression-free interval, Low	n	146.0
+04	TCGA M0 progression-free interval, Low	events	23.0
+04	TCGA M0 progression-free interval, Middle	n	140.0
+04	TCGA M0 progression-free interval, Middle	events	27.0
+04	TCGA M0 progression-free interval, High	n	107.0
+04	TCGA M0 progression-free interval, High	events	29.0
+04	TCGA M0 progression-free interval	n	393.0
+04	TCGA M0 progression-free interval	events	79.0
+04	TCGA M0 progression-free interval	HR_per_SD	1.310839177126133
+04	TCGA M0 progression-free interval	CI_low	1.0436057009074258
+04	TCGA M0 progression-free interval	CI_high	1.6465024547054876
+04	TCGA M0 progression-free interval	P	0.0199709453221603
+04	TCGA M0 progression-free interval	logrank_P	0.0113134212197583
+04	CPTAC stage I-III progression, Low	n	59.0
+04	CPTAC stage I-III progression, Low	events	9.0
+04	CPTAC stage I-III progression, Middle	n	59.0
+04	CPTAC stage I-III progression, Middle	events	10.0
+04	CPTAC stage I-III progression, High	n	50.0
+04	CPTAC stage I-III progression, High	events	17.0
+04	CPTAC stage I-III progression	n	168.0
+04	CPTAC stage I-III progression	events	36.0
+04	CPTAC stage I-III progression	HR_per_SD	1.3254926477780142
+04	CPTAC stage I-III progression	CI_low	0.960724584116617
+04	CPTAC stage I-III progression	CI_high	1.8287559081555749
+04	CPTAC stage I-III progression	P	0.0861680936377942
+04	CPTAC stage I-III progression	logrank_P	0.0493156001939747
+05	TCGA overall survival, H&E	n	495.0
+05	TCGA overall survival, H&E	events	163.0
+05	TCGA overall survival, H&E	HR_per_SD	1.3901911290700557
+05	TCGA overall survival, H&E	CI_low	1.1933177253370442
+05	TCGA overall survival, H&E	CI_high	1.6195446814461911
+05	TCGA overall survival, H&E	P	2.35357824029473e-05
+05	TCGA overall survival, RNA	n	495.0
+05	TCGA overall survival, RNA	events	163.0
+05	TCGA overall survival, RNA	HR_per_SD	1.257016162671985
+05	TCGA overall survival, RNA	CI_low	1.0627332663625977
+05	TCGA overall survival, RNA	CI_high	1.486816761299618
+05	TCGA overall survival, RNA	P	0.0075797897727478
+05	CPTAC overall survival, H&E	n	189.0
+05	CPTAC overall survival, H&E	events	31.0
+05	CPTAC overall survival, H&E	HR_per_SD	1.4259800763851485
+05	CPTAC overall survival, H&E	CI_low	1.0310011928649383
+05	CPTAC overall survival, H&E	CI_high	1.972276261482243
+05	CPTAC overall survival, H&E	P	0.0319957993265067
+05	CPTAC overall survival, RNA	n	189.0
+05	CPTAC overall survival, RNA	events	31.0
+05	CPTAC overall survival, RNA	HR_per_SD	1.8486217022331548
+05	CPTAC overall survival, RNA	CI_low	1.347179258944751
+05	CPTAC overall survival, RNA	CI_high	2.536709331944634
+05	CPTAC overall survival, RNA	P	0.0001413074857279
+05	TCGA M0 progression-free interval, H&E	n	393.0
+05	TCGA M0 progression-free interval, H&E	events	79.0
+05	TCGA M0 progression-free interval, H&E	HR_per_SD	1.310839177126133
+05	TCGA M0 progression-free interval, H&E	CI_low	1.0436057009074258
+05	TCGA M0 progression-free interval, H&E	CI_high	1.6465024547054876
+05	TCGA M0 progression-free interval, H&E	P	0.0199709453221603
+05	TCGA M0 progression-free interval, RNA	n	393.0
+05	TCGA M0 progression-free interval, RNA	events	79.0
+05	TCGA M0 progression-free interval, RNA	HR_per_SD	1.0888489416999385
+05	TCGA M0 progression-free interval, RNA	CI_low	0.8615900864912183
+05	TCGA M0 progression-free interval, RNA	CI_high	1.3760511366482169
+05	TCGA M0 progression-free interval, RNA	P	0.4760484516008213
+05	CPTAC stage I-III progression, H&E	n	168.0
+05	CPTAC stage I-III progression, H&E	events	36.0
+05	CPTAC stage I-III progression, H&E	HR_per_SD	1.3254926477780142
+05	CPTAC stage I-III progression, H&E	CI_low	0.960724584116617
+05	CPTAC stage I-III progression, H&E	CI_high	1.8287559081555749
+05	CPTAC stage I-III progression, H&E	P	0.0861680936377942
+05	CPTAC stage I-III progression, RNA	n	168.0
+05	CPTAC stage I-III progression, RNA	events	36.0
+05	CPTAC stage I-III progression, RNA	HR_per_SD	1.4504637628648964
+05	CPTAC stage I-III progression, RNA	CI_low	1.0443204618692812
+05	CPTAC stage I-III progression, RNA	CI_high	2.014558944501017
+05	CPTAC stage I-III progression, RNA	P	0.0265076769845945
+06	TCGA overall survival, Low	n	347.0
+06	TCGA overall survival, Low	events	96.0
+06	TCGA overall survival, High	n	148.0
+06	TCGA overall survival, High	events	67.0
+06	TCGA overall survival	n	495.0
+06	TCGA overall survival	events	163.0
+06	TCGA overall survival	HR	2.113744782902526
+06	TCGA overall survival	CI_low	1.5461622441478056
+06	TCGA overall survival	CI_high	2.889681871458592
+06	TCGA overall survival	logrank_P	1.5803420668604644e-06
+06	CPTAC overall survival, Low	n	143.0
+06	CPTAC overall survival, Low	events	19.0
+06	CPTAC overall survival, High	n	46.0
+06	CPTAC overall survival, High	events	12.0
+06	CPTAC overall survival	n	189.0
+06	CPTAC overall survival	events	31.0
+06	CPTAC overall survival	HR	1.957730452147361
+06	CPTAC overall survival	CI_low	0.9495900646042622
+06	CPTAC overall survival	CI_high	4.036171676735451
+06	CPTAC overall survival	logrank_P	0.063505515184927
+07	TCGA M0 progression-free interval, Low	n	298.0
+07	TCGA M0 progression-free interval, Low	events	52.0
+07	TCGA M0 progression-free interval, High	n	95.0
+07	TCGA M0 progression-free interval, High	events	27.0
+07	TCGA M0 progression-free interval	n	393.0
+07	TCGA M0 progression-free interval	events	79.0
+07	TCGA M0 progression-free interval	HR	2.0672201985682626
+07	TCGA M0 progression-free interval	CI_low	1.2979634197086962
+07	TCGA M0 progression-free interval	CI_high	3.292388124719025
+07	TCGA M0 progression-free interval	logrank_P	0.0017724400017391
+07	CPTAC stage I-III progression, Low	n	132.0
+07	CPTAC stage I-III progression, Low	events	24.0
+07	CPTAC stage I-III progression, High	n	36.0
+07	CPTAC stage I-III progression, High	events	12.0
+07	CPTAC stage I-III progression	n	168.0
+07	CPTAC stage I-III progression	events	36.0
+07	CPTAC stage I-III progression	HR	1.9175727112404688
+07	CPTAC stage I-III progression	CI_low	0.9586949881168848
+07	CPTAC stage I-III progression	CI_high	3.835510927325104
+07	CPTAC stage I-III progression	logrank_P	0.061022790282506
+08	TCGA	n	495.0
+08	TCGA	rho	-0.0041202148163098
+08	TCGA	P	0.9271448673409824
+08	CPTAC	n	189.0
+08	CPTAC	rho	-0.1238308537300698
+08	CPTAC	P	0.0895758551106926
+09	TCGA	n_nonresponder	303.0
+09	TCGA	n_responder	192.0
+09	TCGA	median_nonresponder	-0.0054853620225011
+09	TCGA	median_responder	-0.0040716328101751
+09	TCGA	P	0.3640545004047669
+09	CPTAC	n_nonresponder	135.0
+09	CPTAC	n_responder	54.0
+09	CPTAC	median_nonresponder	-0.018931258772042
+09	CPTAC	median_responder	0.0042271069013571
+09	CPTAC	P	0.126239898005234
+10	TCGA, Low	n	165.0
+10	TCGA, Low	responders	59.0
+10	TCGA, Middle	n	165.0
+10	TCGA, Middle	responders	68.0
+10	TCGA, High	n	165.0
+10	TCGA, High	responders	65.0
+10	TCGA	P	0.5850571219962186
+10	CPTAC, Low	n	63.0
+10	CPTAC, Low	responders	16.0
+10	CPTAC, Middle	n	63.0
+10	CPTAC, Middle	responders	14.0
+10	CPTAC, High	n	63.0
+10	CPTAC, High	responders	24.0
+10	CPTAC	P	0.1132930133636302
+11	nivolumab, Low	n	58.0
+11	nivolumab, Low	responders	15.0
+11	nivolumab, Middle	n	56.0
+11	nivolumab, Middle	responders	10.0
+11	nivolumab, High	n	58.0
+11	nivolumab, High	responders	14.0
+11	nivolumab	P	0.5632173668161289
+12	CheckMate 025, overall survival	interaction_HR	1.34529143799194
+12	CheckMate 025, overall survival	interaction_P	0.0482637284242701
+12	CheckMate 025, overall survival, Nivolumab	n	120.0
+12	CheckMate 025, overall survival, Nivolumab	events	83.0
+12	CheckMate 025, overall survival, Nivolumab	HR_per_SD	1.45669052700503
+12	CheckMate 025, overall survival, Nivolumab	CI_low	1.1847546283544397
+12	CheckMate 025, overall survival, Nivolumab	CI_high	1.7910436816891466
+12	CheckMate 025, overall survival, Nivolumab	P	0.0003596295576601
+12	CheckMate 025, overall survival, Everolimus	n	130.0
+12	CheckMate 025, overall survival, Everolimus	events	108.0
+12	CheckMate 025, overall survival, Everolimus	HR_per_SD	1.0915611469131117
+12	CheckMate 025, overall survival, Everolimus	CI_low	0.8839343523612782
+12	CheckMate 025, overall survival, Everolimus	CI_high	1.347957271111102
+12	CheckMate 025, overall survival, Everolimus	P	0.4157224404042935
+12	CheckMate 025, progression-free survival	interaction_HR	1.41139104155806
+12	CheckMate 025, progression-free survival	interaction_P	0.0166846796288525
+12	CheckMate 025, progression-free survival, Nivolumab	n	120.0
+12	CheckMate 025, progression-free survival, Nivolumab	events	105.0
+12	CheckMate 025, progression-free survival, Nivolumab	HR_per_SD	1.54441999028678
+12	CheckMate 025, progression-free survival, Nivolumab	CI_low	1.252223138360231
+12	CheckMate 025, progression-free survival, Nivolumab	CI_high	1.9047987801286344
+12	CheckMate 025, progression-free survival, Nivolumab	P	4.8673615743652456e-05
+12	CheckMate 025, progression-free survival, Everolimus	n	130.0
+12	CheckMate 025, progression-free survival, Everolimus	events	117.0
+12	CheckMate 025, progression-free survival, Everolimus	HR_per_SD	1.1508978911315808
+12	CheckMate 025, progression-free survival, Everolimus	CI_low	0.9454106339561
+12	CheckMate 025, progression-free survival, Everolimus	CI_high	1.4010482939761664
+12	CheckMate 025, progression-free survival, Everolimus	P	0.1613483185398412
+12	JAVELIN Renal 101, progression-free survival	interaction_HR	0.683878131864408
+12	JAVELIN Renal 101, progression-free survival	interaction_P	0.0009033204446831
+12	JAVELIN Renal 101, progression-free survival, Avelumab + axitinib	n	354.0
+12	JAVELIN Renal 101, progression-free survival, Avelumab + axitinib	events	157.0
+12	JAVELIN Renal 101, progression-free survival, Avelumab + axitinib	HR_per_SD	0.9086399698994332
+12	JAVELIN Renal 101, progression-free survival, Avelumab + axitinib	CI_low	0.7683719629362505
+12	JAVELIN Renal 101, progression-free survival, Avelumab + axitinib	CI_high	1.074514212808859
+12	JAVELIN Renal 101, progression-free survival, Avelumab + axitinib	P	0.2627621351149108
+12	JAVELIN Renal 101, progression-free survival, Sunitinib	n	372.0
+12	JAVELIN Renal 101, progression-free survival, Sunitinib	events	201.0
+12	JAVELIN Renal 101, progression-free survival, Sunitinib	HR_per_SD	1.3174982228715095
+12	JAVELIN Renal 101, progression-free survival, Sunitinib	CI_low	1.1349064066393748
+12	JAVELIN Renal 101, progression-free survival, Sunitinib	CI_high	1.5294667094263306
+12	JAVELIN Renal 101, progression-free survival, Sunitinib	P	0.0002916994366897
+13	TCGA high	tiles	22506.0
+13	TCGA high	scored	13500.0
+13	TCGA high	median	0.1095985
+13	TCGA low	tiles	3563.0
+13	TCGA low	scored	3269.0
+13	TCGA low	median	-0.190359
+13	CPTAC high	tiles	4481.0
+13	CPTAC high	scored	2725.0
+13	CPTAC high	median	0.166374
+13	CPTAC low	tiles	3797.0
+13	CPTAC low	scored	3083.0
+13	CPTAC low	median	-0.140963
+13	eosinophilic tiles, CPTAC Low	n	63.0
+13	eosinophilic tiles, CPTAC Low	mean_percent	0.7323816356259875
+13	eosinophilic tiles, CPTAC Low	CI_low	0.0738836489063495
+13	eosinophilic tiles, CPTAC Low	CI_high	1.923275649100684
+13	eosinophilic tiles, CPTAC Middle	n	63.0
+13	eosinophilic tiles, CPTAC Middle	mean_percent	1.180760041208408
+13	eosinophilic tiles, CPTAC Middle	CI_low	0.4743763167946344
+13	eosinophilic tiles, CPTAC Middle	CI_high	2.0342359741392144
+13	eosinophilic tiles, CPTAC High	n	60.0
+13	eosinophilic tiles, CPTAC High	mean_percent	9.08933689409093
+13	eosinophilic tiles, CPTAC High	CI_low	4.057496132107639
+13	eosinophilic tiles, CPTAC High	CI_high	15.315285157295657
+13	score and eosinophilic share, CPTAC	n	186.0
+13	score and eosinophilic share, CPTAC	rho	0.4599603312067395
+13	score and eosinophilic share, CPTAC	P	3.985206701768292e-11
+13	eosinophilic tiles, TCGA Low	n	165.0
+13	eosinophilic tiles, TCGA Low	mean_percent	3.36556485891182
+13	eosinophilic tiles, TCGA Low	CI_low	1.6613598367682212
+13	eosinophilic tiles, TCGA Low	CI_high	5.546951359614602
+13	eosinophilic tiles, TCGA Middle	n	164.0
+13	eosinophilic tiles, TCGA Middle	mean_percent	10.458151815639338
+13	eosinophilic tiles, TCGA Middle	CI_low	7.127106494729001
+13	eosinophilic tiles, TCGA Middle	CI_high	14.106477119968105
+13	eosinophilic tiles, TCGA High	n	158.0
+13	eosinophilic tiles, TCGA High	mean_percent	41.08012572129398
+13	eosinophilic tiles, TCGA High	CI_low	34.72431236439262
+13	eosinophilic tiles, TCGA High	CI_high	47.692802078597325
+13	score and eosinophilic share, TCGA	n	487.0
+13	score and eosinophilic share, TCGA	rho	0.4332340089253824
+13	score and eosinophilic share, TCGA	P	1.0608654266321612e-23
+13	score by tissue, TCGA	n	175.0
+13	score by tissue, TCGA	eosinophilic_higher	164.0
+13	score by tissue, TCGA	median_difference	0.0612277537055176
+13	score by tissue, CPTAC	n	38.0
+13	score by tissue, CPTAC	eosinophilic_higher	38.0
+13	score by tissue, CPTAC	median_difference	0.0500927252086942
